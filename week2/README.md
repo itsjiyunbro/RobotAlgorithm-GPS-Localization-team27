@@ -25,7 +25,8 @@ week2/
 │       └── campus.geojson           # 캠퍼스 지도 데이터
 └── reports/
     └── figures/
-        └── team27_week2_run30s.mp4  # 30초 실행 영상
+        ├── team27_week2_serial_monitor.png  # 시리얼 모니터 확인 화면
+        └── team27_week2_run30s.mp4          # 30초 실행 영상
 ```
 
 ## 준비물과 환경
@@ -77,8 +78,15 @@ git clone https://github.com/itsjiyunbro/RobotAlgorithm-GPS-Localization-team27.
 
 ## 결과
 
-- 30초 실행 영상: [team27_week2_run30s.mp4](reports/figures/team27_week2_run30s.mp4)
+### 1.2 아두이노 업로드와 시리얼 모니터 확인
 
+Arduino Mega 2560(COM3)에 GPS_LLA.ino를 업로드한 뒤 시리얼 모니터(115200 baud)로 본 화면입니다. 건물 안에서 확인해 위성을 잡지 못했기 때문에 `[NaN, NaN, NaN]`이 나오며, 실내에서는 이 출력이 정상입니다.
+
+![시리얼 모니터 확인 화면](reports/figures/team27_week2_serial_monitor.png)
+
+### 2.2 30초 실행 영상
+
+[team27_week2_run30s.mp4](reports/figures/team27_week2_run30s.mp4)
 
 ## 지도 데이터
 

@@ -24,10 +24,8 @@ week2/
 │       ├── xy_to_latlon.m           # 지도 좌표 (m) → 위도·경도
 │       └── campus.geojson           # 캠퍼스 지도 데이터
 └── reports/
-    ├── team27_week2_star_log.csv    # 별 궤적 기록
     └── figures/
-        ├── team27_week2_run30s.mp4  # 30초 실행 영상
-        └── team27_week2_star.png    # 별 궤적 캡처
+        └── team27_week2_run30s.mp4  # 30초 실행 영상
 ```
 
 ## 준비물과 환경
@@ -86,9 +84,7 @@ git clone https://github.com/itsjiyunbro/RobotAlgorithm-GPS-Localization-team27.
 ## 결과
 
 - 30초 실행 영상: [team27_week2_run30s.mp4](reports/figures/team27_week2_run30s.mp4)
-- 별 궤적 기록: [team27_week2_star_log.csv](reports/team27_week2_star_log.csv)
 
-![별 궤적](reports/figures/team27_week2_star.png)
 
 ## 지도 데이터
 

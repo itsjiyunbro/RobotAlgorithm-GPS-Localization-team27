@@ -75,12 +75,6 @@ git clone https://github.com/itsjiyunbro/RobotAlgorithm-GPS-Localization-team27.
 
 > Linux에서 포트 권한 오류가 나면 `sudo usermod -aG dialout $USER`를 실행하고 다시 로그인합니다.
 
-### 3. 별 궤적 기록하기
-
-1. `main.m` 29행을 `logFile  = 'star_log.csv';`로 바꾸고 실행합니다.
-2. 실행한 폴더(`week2/src/GPS_KalmanFilter_HW`)에 `star_log.csv`가 생기고, 1초마다 한 줄씩 쌓입니다. 같은 이름의 파일이 있으면 그 뒤에 이어 씁니다.
-3. 열 순서: 시각, 원래 GPS 위도·경도·고도, 센서 위도·경도, 칼만 추정 위도·경도, 추정 표준편차(m)
-
 ## 결과
 
 - 30초 실행 영상: [team27_week2_run30s.mp4](reports/figures/team27_week2_run30s.mp4)

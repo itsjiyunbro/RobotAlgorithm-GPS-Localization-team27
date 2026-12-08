@@ -6,29 +6,6 @@
 - 파란 점: 원래 GPS에 잡음(표준편차 2.5 m)을 더한 센서 값
 - 빨간 선과 원: 칼만 필터 추정 위치와 95% 범위
 
-## 폴더 구조
-
-```
-week2/
-├── README.md
-├── src/
-│   ├── GPS_LLA/
-│   │   └── GPS_LLA.ino              # GPS 문장에서 [위도, 경도, 고도]만 뽑아 시리얼로 출력
-│   └── GPS_KalmanFilter_HW/
-│       ├── main.m                   # 실행 파일: 잡음 추가 → 칼만 필터 → 지도 표시
-│       ├── ArduinoReader.m          # 시리얼 포트에서 한 줄씩 읽기
-│       ├── GpsLLA.m                 # "[위도, 경도, 고도]" 문자열 → 숫자 3개
-│       ├── load_campus_map.m        # campus.geojson 읽기
-│       ├── draw_campus_map.m        # 건물·길 그리기
-│       ├── latlon_to_xy.m           # 위도·경도 → 지도 좌표 (m)
-│       ├── xy_to_latlon.m           # 지도 좌표 (m) → 위도·경도
-│       └── campus.geojson           # 캠퍼스 지도 데이터
-└── reports/
-    └── figures/
-        ├── team27_week2_serial_monitor.png  # 시리얼 모니터 확인 화면
-        └── team27_week2_run30s.mp4          # 30초 실행 영상
-```
-
 ## 준비물과 환경
 
 - Arduino Mega 2560, M5Stack GPS/BDS Unit v1.1 (AT6668)
@@ -75,18 +52,6 @@ git clone https://github.com/itsjiyunbro/RobotAlgorithm-GPS-Localization-team27.
 3. 하늘이 트인 실외에서 실행해야 위치가 잡힙니다. 지도 창을 닫으면 끝납니다.
 
 > Linux에서 포트 권한 오류가 나면 `sudo usermod -aG dialout $USER`를 실행하고 다시 로그인합니다.
-
-## 결과
-
-### 1.2 아두이노 업로드와 시리얼 모니터 확인
-
-Arduino Mega 2560(COM3)에 GPS_LLA.ino를 업로드한 뒤 시리얼 모니터(115200 baud)로 본 화면입니다. 건물 안에서 확인해 위성을 잡지 못했기 때문에 `[NaN, NaN, NaN]`이 나오며, 실내에서는 이 출력이 정상입니다.
-
-![시리얼 모니터 확인 화면](reports/figures/team27_week2_serial_monitor.png)
-
-### 2.2 30초 실행 영상
-
-[team27_week2_run30s.mp4](reports/figures/team27_week2_run30s.mp4)
 
 ## 지도 데이터
 
